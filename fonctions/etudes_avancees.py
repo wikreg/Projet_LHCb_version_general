@@ -1,11 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-Fonctions pour les études avancées (section 3.7) :
+Fonction pour l'étude avancée (section 3.7) :
 - Fit de masse avec bruit de fond parabolique négatif
-- Calcul manuel des sWeights par inversion matricielle 2x2
 """
 
-import numpy as np
 import zfit
 
 
@@ -53,31 +51,3 @@ def fit_masse_parabole_bkg(df, branche="D0_MM", m_min=1820, m_max=1910):
 
     return (result, model, sig_model, bkg_model, masses,
             mu, sigma, c1, c2, n_sig, n_bkg)
-
-
-# %% Calcul manuel des sWeights par inversion de la matrice 2x2
-
-def calcul_sweights_manuel(sig_pdf, bkg_pdf, donnees_masse, N_S, N_B):
-
-    # Évaluation des PDF du signal et du bruit pour chaque candidat
-    m_vals = donnees_masse.to_numpy()
-    f_S = sig_pdf.pdf(m_vals).numpy()
-    f_B = bkg_pdf.pdf(m_vals).numpy()
-
-    # Densité totale attendue pour chaque candidat
-    denom = N_S * f_S + N_B * f_B
-
-    # Éléments de la matrice M (2x2)
-    M_SS = np.sum((f_S * f_S) / (denom ** 2))
-    M_SB = np.sum((f_S * f_B) / (denom ** 2))
-    M_BB = np.sum((f_B * f_B) / (denom ** 2))
-
-    # Inversion analytique de la matrice 2x2 : V = M^(-1)
-    determinant = M_SS * M_BB - M_SB ** 2
-    V_SS = M_BB / determinant
-    V_SB = -M_SB / determinant
-
-    # Calcul analytique des poids sWeight du signal
-    w_sig_manuel = (V_SS * f_S + V_SB * f_B) / denom
-
-    return w_sig_manuel

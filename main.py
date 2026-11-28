@@ -46,14 +46,13 @@ if __name__ == "__main__":
         df_selection_finale=df_selection_finale
     )
 
-    # # Partie 7 (3.7) : Parabole négative, sWeights manuels et bandes latérales
-    # part7_etudes_avancees.executer(
-    #     df_selection_dira=df_selection_dira,
-    #     N_obs=N_obs,
-    #     centres=centres,
-    #     erreurs=erreurs,
-    #     bornes_fit=bornes_fit,
-    #     largeur_classe=largeur_classe,
-    #     chi2_reduit_lin=chi2_reduit_lin,
-    #     resultats_splot=resultats_splot
-    # )
+    # Partie 7 (3.7) : Parabole négative, sWeights manuels et bandes latérales
+    part7_etudes_avancees.executer(
+    df_selection_dira=df_selection_dira,
+    N_obs=N_obs,
+    centres=centres,
+    erreurs=erreurs,
+    bornes_fit=bornes_fit,
+    largeur_classe=largeur_classe,
+    chi2_reduit_lin=chi2_reduit_lin
+    )
