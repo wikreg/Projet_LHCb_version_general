@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Chargement et exploration des données
 
@@ -7,11 +6,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import uproot
-from config import CHEMIN_DONNEES
 from fonctions.donnees import charge_donnees, dessine_branche
 
 
-def executer(chemin=CHEMIN_DONNEES, tracer_branches=True):
+def executer(chemin="donnees/MasterclassData_2012_all.root", tracer_branches=True):
 
     # %% 2. Chargement des données
     fichier = uproot.open(chemin)

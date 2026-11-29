@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Méthode sPlot, calcul des sWeights et fit pondéré de la durée de vie 
 

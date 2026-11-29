@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Fit de masse avec bruit de fond parabolique négatif
 

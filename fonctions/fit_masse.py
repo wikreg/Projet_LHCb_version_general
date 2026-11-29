@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Fonctions d'ajustement de la distribution de masse du D0.
 

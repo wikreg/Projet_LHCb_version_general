@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Ajustements de la masse du D0 (fond uniforme et fond linéaire), pulls et chi2 réduit
 

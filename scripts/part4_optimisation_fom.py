@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Optimisation des sélections par FOM avec et sans PID
 

@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Fonctions d'estimation signal/bruit de fond et d'optimisation par FOM.
 

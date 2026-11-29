@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Mesure de la durée de vie du D0 (fit exponentiel simple et fit avec modèle temporel du bruit de fond)
 

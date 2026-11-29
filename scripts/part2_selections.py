@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Premières sélections, identification pion/kaon et estimation S/B
 

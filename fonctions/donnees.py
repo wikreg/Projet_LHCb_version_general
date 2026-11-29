@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 
 # Fonctions de chargement et de visualisation des données.
 
