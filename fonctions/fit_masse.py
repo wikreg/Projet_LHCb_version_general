@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Fonctions d'ajustement de la distribution de masse du D0.
-(Issues des cellules 30 et 34 du script initial)
-"""
+
+# Fonctions d'ajustement de la distribution de masse du D0.
 
 import zfit
 

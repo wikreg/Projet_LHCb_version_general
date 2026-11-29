@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Partie 7 (Section 3.7) : Étude avancée
-- Ajustement de masse avec bruit de fond parabolique négatif
-"""
+
+# Ajustement de masse avec bruit de fond parabolique négatif
 
 import sys
 from pathlib import Path

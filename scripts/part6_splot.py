@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Partie 6 : Méthode sPlot, calcul des sWeights et fit pondéré de la durée
-de vie (cellules 51 à 59).
-"""
+
+# Méthode sPlot, calcul des sWeights et fit pondéré de la durée de vie 
 
 import sys
 from pathlib import Path

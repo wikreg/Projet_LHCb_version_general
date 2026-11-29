@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
-"""
-Partie 2 : Premières sélections, identification pion/kaon et estimation S/B
-(cellules 7 à 21).
-"""
+
+# Premières sélections, identification pion/kaon et estimation S/B
+
 
 import sys
 from pathlib import Path

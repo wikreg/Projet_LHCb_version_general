@@ -1,10 +1,5 @@
 # -*- coding: utf-8 -*-
-"""
-Script principal : enchaîne toutes les parties de l'analyse LHCb (D0 -> K- pi+).
-Il est aussi possible d'exécuter chaque fichier de scripts/ individuellement.
-"""
 
-from config import CHEMIN_DONNEES
 from scripts import (
     part1_exploration,
     part2_selections,
@@ -17,8 +12,9 @@ from scripts import (
 
 
 if __name__ == "__main__":
+    
     # Partie 1 : Chargement et exploration des données
-    df = part1_exploration.executer(chemin=CHEMIN_DONNEES, tracer_branches=True)
+    df = part1_exploration.executer(chemin="donnees/MasterclassData_2012_all.root", tracer_branches=True)
 
     # Partie 2 : Premières sélections, identification pion/kaon et estimation S/B
     df_selection_comb, df_selection_dira = part2_selections.executer(df=df)
@@ -46,7 +42,7 @@ if __name__ == "__main__":
         df_selection_finale=df_selection_finale
     )
 
-    # Partie 7 (3.7) : Parabole négative, sWeights manuels et bandes latérales
+    # Partie 7 : Parabole négative et bandes latérales
     part7_etudes_avancees.executer(
     df_selection_dira=df_selection_dira,
     N_obs=N_obs,

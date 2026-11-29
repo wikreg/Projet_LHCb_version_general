@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Partie 3 : Ajustements de la masse du D0 (fond uniforme et fond linéaire),
-pulls et chi2 réduit (cellules 22 à 34).
-"""
+
+# Ajustements de la masse du D0 (fond uniforme et fond linéaire), pulls et chi2 réduit
 
 import sys
 from pathlib import Path

@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Fonction pour l'étude avancée (section 3.7) :
-- Fit de masse avec bruit de fond parabolique négatif
-"""
+
+# Fit de masse avec bruit de fond parabolique négatif
 
 import zfit
 

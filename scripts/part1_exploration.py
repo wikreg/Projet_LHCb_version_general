@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Partie 1 : Chargement et exploration des données (cellules 2 à 6).
-"""
+
+# Chargement et exploration des données
 
 import sys
 from pathlib import Path

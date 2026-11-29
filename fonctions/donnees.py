@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Fonctions de chargement et de visualisation des données.
-(Issues des cellules 4, 5 et 20 du script initial)
-"""
+
+# Fonctions de chargement et de visualisation des données.
 
 import uproot
 import matplotlib.pyplot as plt

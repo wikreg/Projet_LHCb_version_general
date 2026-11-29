@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
-"""
-Fonctions d'estimation signal/bruit de fond et d'optimisation par FOM.
-(Issues des cellules 16, 35 et 37 du script initial)
-"""
+
+# Fonctions d'estimation signal/bruit de fond et d'optimisation par FOM.
+
 
 import numpy as np
 import matplotlib.pyplot as plt

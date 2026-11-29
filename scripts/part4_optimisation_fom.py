@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""
-Partie 4 : Optimisation des sélections par FOM avec et sans PID
-(cellules 35 à 41).
-"""
+
+# Optimisation des sélections par FOM avec et sans PID
 
 import sys
 from pathlib import Path
